@@ -1,14 +1,14 @@
 {
   "snapshotMonth": "2026-12",
-  "generatedUtc": "2026-12-03T11:51:25Z",
+  "generatedUtc": "2026-12-03T17:21:53Z",
   "source": "ProdIP Parquet pipeline (GOLD + ASN dimension)",
   "items": [
     {
       "rir": "ripe",
-      "business": 20670,
-      "education": 463,
+      "business": 20672,
+      "education": 462,
       "hosting": 2228,
-      "isp": 6925,
+      "isp": 6924,
       "government": 1026,
       "total": 31312
     },

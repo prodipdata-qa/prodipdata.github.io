@@ -1,6 +1,6 @@
 {
   "snapshotMonth": "2026-12",
-  "generatedUtc": "2026-12-03T11:51:25Z",
+  "generatedUtc": "2026-12-03T17:21:53Z",
   "source": "ProdIP Parquet pipeline (GOLD + ASN dimension)",
   "items": [
     {
@@ -19,7 +19,7 @@
       "iso2": "RU",
       "countryName": "Russia",
       "rir": "ripe",
-      "asnCount": 5041
+      "asnCount": 5040
     },
     {
       "iso2": "IN",
@@ -37,7 +37,7 @@
       "iso2": "DE",
       "countryName": "Germany",
       "rir": "ripe",
-      "asnCount": 2410
+      "asnCount": 2409
     },
     {
       "iso2": "GB",
@@ -49,13 +49,13 @@
       "iso2": "PL",
       "countryName": "Poland",
       "rir": "ripe",
-      "asnCount": 2145
+      "asnCount": 2146
     },
     {
       "iso2": "AU",
       "countryName": "Australia",
       "rir": "apnic",
-      "asnCount": 1757
+      "asnCount": 1755
     },
     {
       "iso2": "CA",
@@ -205,13 +205,13 @@
       "iso2": "SG",
       "countryName": "Singapore",
       "rir": "apnic",
-      "asnCount": 475
+      "asnCount": 476
     },
     {
       "iso2": "TH",
       "countryName": "Thailand",
       "rir": "apnic",
-      "asnCount": 471
+      "asnCount": 472
     },
     {
       "iso2": "NZ",
@@ -289,7 +289,7 @@
       "iso2": "TW",
       "countryName": "Taiwan",
       "rir": "apnic",
-      "asnCount": 262
+      "asnCount": 263
     },
     {
       "iso2": "HU",

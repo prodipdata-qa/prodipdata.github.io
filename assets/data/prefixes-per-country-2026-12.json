@@ -1,17 +1,17 @@
 {
   "snapshotMonth": "2026-12",
-  "generatedUtc": "2026-12-03T11:51:25Z",
+  "generatedUtc": "2026-12-03T17:21:53Z",
   "source": "ProdIP Parquet pipeline (GOLD + ASN dimension)",
   "items": [
     {
       "iso2": "US",
       "countryName": "United States",
       "rir": "arin",
-      "prefixCount": 5873487,
-      "ipv4Count": 1503612672,
+      "prefixCount": 5873486,
+      "ipv4Count": 1503612416,
       "asnCount": 19283,
       "population": 327167434,
-      "prefixesPerMillionPeople": 17952.5417
+      "prefixesPerMillionPeople": 17952.5386
     },
     {
       "iso2": "CN",
@@ -39,7 +39,7 @@
       "rir": "ripe",
       "prefixCount": 549385,
       "ipv4Count": 140642560,
-      "asnCount": 2410,
+      "asnCount": 2409,
       "population": 82927922,
       "prefixesPerMillionPeople": 6624.8495
     },
@@ -119,7 +119,7 @@
       "rir": "apnic",
       "prefixCount": 209181,
       "ipv4Count": 53550336,
-      "asnCount": 1757,
+      "asnCount": 1755,
       "population": 24992369,
       "prefixesPerMillionPeople": 8369.7948
     },
@@ -139,7 +139,7 @@
       "rir": "ripe",
       "prefixCount": 180059,
       "ipv4Count": 46095104,
-      "asnCount": 5041,
+      "asnCount": 5040,
       "population": 144478050,
       "prefixesPerMillionPeople": 1246.2724
     },
@@ -149,7 +149,7 @@
       "rir": "apnic",
       "prefixCount": 146475,
       "ipv4Count": 37497600,
-      "asnCount": 262,
+      "asnCount": 263,
       "population": 23451837,
       "prefixesPerMillionPeople": 6245.7794
     },
@@ -199,7 +199,7 @@
       "rir": "apnic",
       "prefixCount": 112480,
       "ipv4Count": 28794880,
-      "asnCount": 475,
+      "asnCount": 476,
       "population": 5638676,
       "prefixesPerMillionPeople": 19947.9452
     },
@@ -239,7 +239,7 @@
       "rir": "ripe",
       "prefixCount": 83226,
       "ipv4Count": 21305856,
-      "asnCount": 2145,
+      "asnCount": 2146,
       "population": 37978548,
       "prefixesPerMillionPeople": 2191.395
     },
@@ -399,7 +399,7 @@
       "rir": "apnic",
       "prefixCount": 39726,
       "ipv4Count": 10169856,
-      "asnCount": 471,
+      "asnCount": 472,
       "population": 69428524,
       "prefixesPerMillionPeople": 572.1856
     },

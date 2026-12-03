@@ -1,6 +1,6 @@
 {
   "requestedYear": 2026,
-  "generatedUtc": "2026-12-03T11:51:25Z",
+  "generatedUtc": "2026-12-03T17:21:53Z",
   "source": "ProdIP Parquet pipeline (GOLD + ASN dimension)",
   "items": [
     {
@@ -8069,7 +8069,7 @@
     {
       "autonomousSystem": "AS200173",
       "id": 200173,
-      "name": "AdGuard Software Limited",
+      "name": "AGMail",
       "type": "Business",
       "webSite": "adguard.com",
       "ipv4": 2304,
@@ -9435,7 +9435,7 @@
       "id": 399359,
       "name": "Maxcy",
       "type": "Business",
-      "webSite": "kt.com",
+      "webSite": "hgcbroadband.com",
       "ipv4": 2816,
       "created": "2026/03/24",
       "country": "United States",
@@ -12988,7 +12988,7 @@
       "id": 274418,
       "name": "WebHome Telecomunicaciones",
       "type": "ISP",
-      "webSite": "level3.com",
+      "webSite": "cogentco.com",
       "ipv4": 512,
       "created": "2026/04/21",
       "country": "Mexico",
@@ -17694,7 +17694,7 @@
     {
       "autonomousSystem": "AS219522",
       "id": 219522,
-      "name": "Pupnet LTD",
+      "name": "PUP",
       "type": "Business",
       "webSite": "pup.net.uk",
       "ipv4": 512,
@@ -18840,7 +18840,7 @@
       "id": 219427,
       "name": "Vertexcore. Pte. Ltd.",
       "type": "Business",
-      "webSite": "comcast.com",
+      "webSite": "cherryservers.com",
       "ipv4": 9216,
       "created": "2026/06/16",
       "country": "Singapore",
@@ -19586,7 +19586,7 @@
     {
       "autonomousSystem": "AS402664",
       "id": 402664,
-      "name": "EHOCGL",
+      "name": "Evergreen",
       "type": "Business",
       "webSite": "antboxnetworks.com",
       "ipv4": 512,
@@ -22789,7 +22789,7 @@
       "id": 402821,
       "name": "NETVAZ",
       "type": "Business",
-      "webSite": "mimsms.com",
+      "webSite": "netvaz.com",
       "ipv4": 768,
       "created": "2026/07/27",
       "country": "United States",
@@ -24217,9 +24217,9 @@
     {
       "autonomousSystem": "AS219048",
       "id": 219048,
-      "name": "Sachin Kothawade trading as SUN IT SOLUTIONS",
+      "name": "EDGE",
       "type": "Business",
-      "webSite": "sunservers.net",
+      "webSite": "gcicom.net",
       "ipv4": 512,
       "created": "2026/08/06",
       "country": "India",
